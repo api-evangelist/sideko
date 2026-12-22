@@ -160,6 +160,19 @@ Postman and Open Collection request collections.
 - [Sideko API Projects Mock Servers API](https://apis.io/collections/sideko/postman-sideko-mock-servers-api/)
 - [Sideko API Projects SDK Generation API](https://apis.io/collections/sideko/postman-sideko-sdk-generation-api/)
 
+#### Overlays (8)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [Sideko Api Projects Api Phrasing Overlay](https://apis.io/overlays/sideko/sideko-api-projects-api-phrasing-overlay/)
+- [Sideko Api Versions Api Phrasing Overlay](https://apis.io/overlays/sideko/sideko-api-versions-api-phrasing-overlay/)
+- [Sideko Authentication Api Phrasing Overlay](https://apis.io/overlays/sideko/sideko-authentication-api-phrasing-overlay/)
+- [Sideko Documentation Api Phrasing Overlay](https://apis.io/overlays/sideko/sideko-documentation-api-phrasing-overlay/)
+- [Sideko Linting Api Phrasing Overlay](https://apis.io/overlays/sideko/sideko-linting-api-phrasing-overlay/)
+- [Sideko Mcp Generation Api Phrasing Overlay](https://apis.io/overlays/sideko/sideko-mcp-generation-api-phrasing-overlay/)
+- [Sideko Mock Servers Api Phrasing Overlay](https://apis.io/overlays/sideko/sideko-mock-servers-api-phrasing-overlay/)
+- [Sideko Sdk Generation Api Phrasing Overlay](https://apis.io/overlays/sideko/sideko-sdk-generation-api-phrasing-overlay/)
+
 #### Governance rules (2)
 
 Spectral rulesets for the provider's contracts.
@@ -174,11 +187,12 @@ Authentication, trust centre, and vulnerability disclosure.
 - [Sideko Authentication](https://apis.io/security/sideko/sideko-authentication/)
 - [Sideko Domain Security](https://apis.io/security/sideko/sideko-domain-security/)
 
-#### Plans and pricing (1)
+#### Plans and pricing (2)
 
 Published plans, tiers and prices.
 
 - [Sideko Plans Pricing](https://apis.io/plans/sideko/sideko-plans-pricing/)
+- [Sideko Price Estimates](https://apis.io/plans/sideko/sideko-price-estimates/)
 
 #### Rate limits (1)
 
@@ -199,25 +213,24 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Website](https://www.sideko.dev/)
 - [Documentation](https://docs.sideko.dev/)
 - [Pricing](https://sideko.dev/pricing)
-- [Changelog](https://docs.sideko.dev/changelog/)
 - [Blog](https://sideko.dev/resources)
-- [Terms of service](https://www.sideko.dev/legal/terms)
-- [Privacy policy](https://www.sideko.dev/legal/privacy)
+- [Terms of service](https://sideko.dev/legal/terms-of-service)
+- [Privacy policy](https://sideko.dev/legal/privacy-policy)
 
 ## API Evangelist rating
 
-**Kin Score 40.4** — developing · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 46.1** — developing · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
-| Discoverability | 57.1 |
-| Contract quality | 71.8 |
+| Discoverability | 64.3 |
+| Contract quality | 80.1 |
 | Contract governance | 27.3 |
-| Operational transparency | 10.5 |
+| Operational transparency | 9.5 |
 | Developer ergonomics | 32.1 |
-| Access clarity | 31.6 |
+| Access clarity | 51.1 |
 
-**Agent readiness 20.2** — agent-aware
+**Agent readiness 19.8** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -242,8 +255,13 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | — |
 | Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 15.5** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 10.0** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/sideko/](https://apis.io/providers/sideko/).
 
